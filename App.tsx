@@ -14,7 +14,7 @@ const RIG_VIDEO_URL = VIDEO_URL;
 /* Video for the games button in the nav */
 const GAME_VIDEO_URL = 'https://aelxhrtr539redcp.public.blob.vercel-storage.com/150759.mp4';
 
-const RESUME_URL = 'https://aelxhrtr539redcp.public.blob.vercel-storage.com/Ganesh_V_Resume_SOC_Analyst.pdf';
+const RESUME_URL = 'https://aelxhrtr539redcp.public.blob.vercel-storage.com/GaneshVResumeUpdated.pdf';
 
 const CERTS: { title: string; url?: string }[] = [
   { title: 'AICTE Internship — Data Analysis with LLM', url: 'https://aelxhrtr539redcp.public.blob.vercel-storage.com/Data%20science%20internship.pdf' },
